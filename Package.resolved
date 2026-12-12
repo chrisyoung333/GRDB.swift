@@ -1,0 +1,15 @@
+{
+  "originHash" : "19a39b8870d1cd433efc5b087c002d803a03b673f970e120bdc1866487e9a5f3",
+  "pins" : [
+    {
+      "identity" : "sqlcipher.swift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/sqlcipher/SQLCipher.swift.git",
+      "state" : {
+        "revision" : "3e5fff3f81d21f5605270454482c14ac512eb54e",
+        "version" : "4.21.0"
+      }
+    }
+  ],
+  "version" : 3
+}
